@@ -4,7 +4,7 @@ Early version 1.x use only KU (Kaset or เกษตร) character encoding, ver
 
 The file format is similar to WordStar file format.
 
-### Kaset-RW (Kaset Rajavithi Word PC)
+## Kaset-RW (Kaset Rajavithi Word PC)
 
 This was early Thai character encoding from Department of Computer Engineering, Kasetsart University.
 It was used mainly in microcomputer hardware and software before TIS-620 standard.
@@ -57,7 +57,7 @@ Font used by Rajavithi Word PC
 | 1F  |  [US] | `<Ctrl><P><3>` | Printing in font 4, RW 2.0    |
 | 8D  |       |                | Soft Carriage Return (inserted, followed by line feed (LF) `0A` to mark soft line break at word-wrap), RW 2.3 |
 
-### Table code
+## Table code
 
 These character was use as box-drawing characters for making table in Rajavithi Word PC.
 
